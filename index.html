@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Live Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="app-header">
+        <h1>Live Weather Dashboard</h1>
+        <p class="app-subtitle">
+          Current conditions and a 5-day forecast powered by Open-Meteo
+        </p>
+      </header>
+
+      <main class="dashboard">
+        <section class="search-section" aria-label="City search">
+          <form id="search-form" class="search-form" novalidate>
+            <label for="city-input" class="search-label">City name</label>
+            <div class="search-controls">
+              <input
+                id="city-input"
+                class="search-input"
+                name="city"
+                type="text"
+                placeholder="Search a city, e.g. Pune or Chennai"
+                autocomplete="off"
+              />
+              <button id="search-btn" class="search-button" type="submit">
+                Search
+              </button>
+            </div>
+          </form>
+
+          <p
+            id="status-message"
+            class="status-message"
+            role="status"
+            aria-live="polite"
+          ></p>
+        </section>
+
+        <section
+          id="current-weather"
+          class="current-weather-card"
+          aria-label="Current weather"
+        ></section>
+
+        <section
+          id="forecast-container"
+          class="forecast-container"
+          aria-label="5-day forecast"
+        ></section>
+      </main>
+    </div>
+  </body>
+</html>
